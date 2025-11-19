@@ -1,0 +1,5 @@
+{
+  "name": "GraphRAG Gemini",
+  "description": "A sophisticated RAG-style chatbot utilizing Gemini 2.5 Flash with Google Search Grounding. Features a simulated LangGraph visualization to display the agent's reasoning and retrieval process in real-time.",
+  "requestFramePermissions": []
+}
